@@ -1,7 +1,7 @@
 @extends('layouts.frontend')
 
-@section('title', 'About Us | ' . \App\Models\Setting::get('site_name', 'HolidayKart') . ' - Your Journey, Our Passion')
-@section('meta_description', 'From hidden gems to world-famous landmarks, HolidayKart curates experiences that transform simple trips into lifelong memories.')
+@section('title', 'About Us | Passage 4 to 7 - Your Journey, Our Passion')
+@section('meta_description', 'From hidden gems to world-famous landmarks, Passage 4 to 7 curates experiences that transform simple trips into lifelong memories.')
 
 @section('body_class', 'hk-about-page')
 
@@ -110,7 +110,7 @@
 
 @section('content')
 @php
-    $siteName = \App\Models\Setting::get('site_name', 'HolidayKart');
+    $siteName = 'Passage 4 to 7';
 @endphp
 
 <main class="hk-about bg-background text-on-surface font-body-md overflow-x-hidden selection:bg-primary/10 selection:text-primary">
@@ -137,7 +137,7 @@
         </div>
     </section>
 
-    {{-- Founder Spotlight: Ms. Anuja Saxena --}}
+    {{-- Founder Spotlight: Mr. Sammir Vitthani --}}
     <section class="hk-founder py-2xl relative overflow-hidden" id="founder">
         <div class="hk-founder__wash" aria-hidden="true"></div>
         <div class="max-w-container-max mx-auto px-gutter relative z-10">
@@ -148,8 +148,8 @@
                         <div class="hk-founder__frame-accent" aria-hidden="true"></div>
                         <figure class="hk-founder__portrait hk-about-elevation">
                             <img
-                                src="{{ asset('assets/img/about/anuja-saxena.jpg') }}"
-                                alt="Ms. Anuja Saxena, Founder of {{ $siteName }}"
+                                src="{{ asset('assets/img/about/sammir-vitthani.webp') }}"
+                                alt="Mr. Sammir Vitthani, Founder of {{ $siteName }}"
                                 class="w-full h-full object-cover object-top"
                                 width="800"
                                 height="1000"
@@ -158,22 +158,24 @@
                             />
                         </figure>
                         <div class="hk-founder__nameplate">
-                            <p class="hk-founder__name">Ms. Anuja Saxena</p>
-                            <p class="hk-founder__role">Founder · {{ $siteName }}</p>
+                            <p class="hk-founder__name">Mr. Sammir Vitthani</p>
+                            <p class="hk-founder__role">Founder – {{ $siteName }}</p>
                         </div>
                     </div>
-                    <blockquote class="hk-founder__quote mt-lg">
+                    <h3 class="text-primary font-bold text-label-md uppercase mt-lg mb-0">Founder's Philosophy</h3>
+                    <blockquote class="hk-founder__quote mt-md">
                         <span class="hk-founder__quote-mark" aria-hidden="true">“</span>
-                        <p>Travel is not just about reaching a destination—it's about creating memories that stay with you forever. <cite>— Ms. Anuja Saxena</cite></p>
+                        <p>Travel is not just about reaching a destination; it's about creating memories, discovering experiences and making every journey truly unforgettable. <cite>— Mr. Sammir Vitthani</cite></p>
                     </blockquote>
-                    <div class="hk-founder__stats mt-lg grid grid-cols-2 gap-md">
+                    <h3 class="text-primary font-bold text-label-md uppercase mt-lg mb-0">Our Experience at a Glance</h3>
+                    <div class="hk-founder__stats mt-md grid grid-cols-2 gap-md">
                         <div class="hk-founder__stat">
-                            <span class="hk-founder__stat-num">25+</span>
-                            <span class="hk-founder__stat-label">Years in Travel</span>
+                            <span class="hk-founder__stat-num">25+ Years</span>
+                            <span class="hk-founder__stat-label">Experience in the Travel Industry</span>
                         </div>
                         <div class="hk-founder__stat">
-                            <span class="hk-founder__stat-num">8</span>
-                            <span class="hk-founder__stat-label">Years · Thailand Expert</span>
+                            <span class="hk-founder__stat-num">8 Years</span>
+                            <span class="hk-founder__stat-label">Specialized Thailand Destination Experience</span>
                         </div>
                     </div>
                 </aside>
@@ -181,27 +183,27 @@
                 {{-- Story column --}}
                 <div class="lg:col-span-7">
                     <span class="text-secondary-container font-bold text-label-md uppercase tracking-[0.4em] mb-sm block">Meet the Founder</span>
-                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mb-lg">About Ms. Anuja Saxena</h2>
+                    <h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary mb-sm">About Mr. Sammir Vitthani</h2>
+                    <p class="text-secondary-container font-bold mb-lg">Founder – {{ $siteName }}</p>
 
                     <div class="hk-founder__body space-y-lg text-on-surface-variant font-body-md text-body-md hk-about-editorial">
                         <p>
-                            With over <strong class="text-primary font-semibold">25 years of experience</strong> in the travel and tourism industry,
-                            <strong class="text-primary font-semibold">Ms. Anuja Saxena</strong> has dedicated her career to creating exceptional travel experiences built on trust, knowledge, and personalized service.
+                            With over <strong class="text-primary font-semibold">25 years of experience</strong> in the travel and tourism industry, <strong class="text-primary font-semibold">Mr. Sammir Vitthani</strong> has built his professional journey around creating exceptional travel experiences. His extensive industry knowledge, destination expertise and commitment to customer satisfaction have shaped his approach to personalized holiday planning.
                         </p>
                         <p>
-                            Throughout her professional journey, she has worked with leading travel organizations, gaining extensive expertise in holiday planning, destination management, customer relations, and travel operations. Her commitment to excellence and attention to detail have helped countless travelers enjoy seamless and memorable holidays.
+                            Throughout his career, he has worked with leading travel organizations, gaining valuable expertise in holiday planning, destination management, customer relations and travel operations. His professional journey reflects a strong understanding of what makes a travel experience truly memorable.
                         </p>
                         <p>
-                            A key highlight of her career is her <strong class="text-primary font-semibold">8 years of specialized experience in the Thailand destination</strong>. Through hands-on destination knowledge and close collaboration with local tourism partners, hotels, and service providers, she has developed a deep understanding of Thailand's culture, attractions, and unique travel experiences. This expertise enables her to curate well-planned itineraries that combine comfort, authenticity, and outstanding value.
+                            One of the highlights of his career is his <strong class="text-primary font-semibold">8 years of specialized experience in the Thailand destination market</strong>. Through hands-on destination knowledge and close collaboration with local tourism partners, hotels and service providers, he has developed an in-depth understanding of Thailand's culture, attractions and unique travel experiences.
                         </p>
                         <p>
-                            Driven by a passion for travel and a vision to deliver personalized holiday experiences, Ms. Anuja founded <strong class="text-primary font-semibold">{{ $siteName }}</strong>. The company was established with a simple philosophy: every traveler deserves honest guidance, reliable service, and carefully crafted holidays tailored to their interests and budget.
+                            Driven by his passion for travel and a vision to deliver personalized holiday experiences, Mr. Sammir Vitthani established <strong class="text-primary font-semibold">{{ $siteName }}</strong>. His philosophy is simple: every traveller deserves honest guidance, reliable service and carefully crafted holidays that reflect their individual interests and expectations.
                         </p>
                         <p>
-                            At {{ $siteName }}, every itinerary is thoughtfully designed with meticulous attention to detail, ensuring a smooth and enjoyable journey from the moment a trip is planned until the traveler returns home. Whether it's a family vacation, honeymoon, group tour, luxury holiday, or a customized itinerary, Ms. Anuja and her team are committed to delivering experiences that create lasting memories.
+                            At {{ $siteName }}, every itinerary is thoughtfully designed with attention to detail, ensuring a smooth and enjoyable journey from the moment a trip is planned until travellers return home. Whether it is a family vacation, honeymoon, group tour, luxury holiday or customized international getaway, his vision is to create experiences that leave lasting memories.
                         </p>
                         <p>
-                            With decades of industry expertise and an unwavering focus on customer satisfaction, Ms. Anuja continues to lead {{ $siteName }} with the belief that every journey should inspire, enrich, and leave travelers with memories to cherish for a lifetime.
+                            With decades of industry experience and an unwavering focus on customer satisfaction, Mr. Sammir Vitthani continues to lead {{ $siteName }} with the belief that every journey should inspire, enrich and create memories worth cherishing for a lifetime.
                         </p>
                     </div>
                 </div>
