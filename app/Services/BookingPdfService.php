@@ -23,7 +23,6 @@ class BookingPdfService
         return Pdf::loadView($isTransfer ? 'pdf.transfer-ticket' : 'pdf.booking-ticket', [
             'booking' => $booking,
             'summary' => BookingPriceSummary::for($booking),
-            'logo' => Setting::get('site_logo'),
             'siteName' => Setting::get('site_name', 'HolidayKart'),
             'email' => Setting::get('contact_email', 'info@holidaykart.com'),
             'phone' => Setting::get('contact_phone', '+916289684135'),

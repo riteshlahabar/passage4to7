@@ -39,8 +39,8 @@
     <!-- BoxIcon CSS -->
     <link href="{{ asset('assets/css/boxicons.min.css') }}" rel="stylesheet">
     <!-- Style CSS -->
-    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/holidaykart-custom.css') }}?v=36">
+    <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}?v=1">
+    <link rel="stylesheet" href="{{ asset('assets/css/holidaykart-custom.css') }}?v=37">
     @php
         $frontendTheme = \App\Support\FrontendTheme::current();
     @endphp
@@ -51,11 +51,7 @@
     <style id="hk-loader-critical">body.hk-is-loading{overflow:hidden}</style>
     
     <!-- Favicon -->
-    @if(App\Models\Setting::get('site_favicon'))
-        <link rel="icon" href="{{ asset(App\Models\Setting::get('site_favicon')) }}" type="image/png">
-    @else
-        <link rel="icon" href="{{ asset('assets/img/HolidayKart-favicon.png') }}" type="image/gif" sizes="20x20">
-    @endif
+    <link rel="icon" href="{{ asset('assets/img/passage4to7-favicon.png') }}" type="image/png" sizes="192x192">
     
     @yield('styles')
 </head>
@@ -68,7 +64,8 @@
     $contactEmail = App\Models\Setting::get('contact_email', 'info@holidaykart.in');
     $contactAddress = App\Models\Setting::get('contact_address', 'Jaipur, Rajasthan, India');
     $whatsappLink = 'https://wa.me/' . preg_replace('/[^0-9]/', '', $contactPhone);
-    $headerLogo = App\Models\Setting::get('site_logo') ? asset(App\Models\Setting::get('site_logo')) : asset('assets/img/HolidayKart.png');
+    $headerLogo = asset('assets/img/passage4to7-logo.png');
+    $footerLogo = asset('assets/img/passage4to7-logo-white.png');
     $socialUrl = static function (?string $candidate): ?string {
         $url = trim((string) $candidate);
         if ($url === '' || $url === '#' || str_starts_with(strtolower($url), 'javascript:')) {

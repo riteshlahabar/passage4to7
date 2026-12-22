@@ -4,7 +4,7 @@
 @section('title', 'Transfers - ' . \App\Models\Setting::get('site_name', 'HolidayKart'))
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.4">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
 @endsection
 
 @section('content')
@@ -65,7 +65,7 @@
                         <input type="text" name="keyword" class="form-control" placeholder="Search transfers by name or route…" value="{{ request('keyword') }}" style="height:45px;border-radius:10px;">
                     </div>
                     <div class="col-lg-2 col-md-3">
-                        <button type="submit" class="btn w-100 text-white fw-semibold" style="background:#F47B20;border:none;height:45px;border-radius:10px;">
+                        <button type="submit" class="btn w-100 text-white fw-semibold" style="background:#D21F36;border:none;height:45px;border-radius:10px;">
                             <i class="bi bi-search me-1"></i> Search
                         </button>
                     </div>

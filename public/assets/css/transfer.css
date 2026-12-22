@@ -75,7 +75,7 @@ body.transfer-page {
   font-size: 1.05em;
   padding: 0.12em 0.45em;
   border-radius: 0.35rem;
-  background: var(--hk-orange, #F47B20);
+  background: var(--hk-orange, #D21F36);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -697,7 +697,7 @@ body.transfer-page {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  background: #f97316;
+  background: #D21F36;
   color: #fff !important;
   font-family: var(--font-poppins);
   font-weight: 700;
@@ -713,7 +713,7 @@ body.transfer-page {
 }
 
 .transfer-route-card__btn:hover {
-  background: #ea580c;
+  background: #B0182C;
   color: #fff;
 }
 
@@ -1772,8 +1772,8 @@ body.modal-open {
 }
 
 .promo-badge-klook {
-  background: #ffedd5;
-  color: #ea580c;
+  background: #FDECEE;
+  color: #B0182C;
   font-family: var(--font-poppins);
   font-weight: 600;
   font-size: 11px;
@@ -1854,7 +1854,7 @@ body.modal-open {
   font-family: var(--font-poppins);
   font-weight: 700;
   font-size: 24px;
-  color: #f97316;
+  color: #D21F36;
   line-height: 1.2;
   margin-top: 2px;
 }
@@ -2568,7 +2568,7 @@ body.modal-open {
   gap: 8px;
   padding: 12px 22px;
   border-radius: 10px;
-  background: #F47B20;
+  background: #D21F36;
   color: #fff !important;
   font-family: var(--font-poppins);
   font-size: 14px;
@@ -2579,7 +2579,7 @@ body.modal-open {
 }
 
 .transfer-list-page .transfer-route-card__book:hover {
-  background: #d96a15;
+  background: #B0182C;
   color: #fff !important;
 }
 

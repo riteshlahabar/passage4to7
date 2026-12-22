@@ -5,18 +5,18 @@
     --hk-navy: #012f63;
     --hk-navy-deep: #071525;
     --hk-navy-mid: #024a7a;
-    --hk-orange: #F47B20;
-    --hk-orange-hover: #d96a15;
-    --hk-orange-light: #FFF3E8;
-    --hk-coral: #F47B20;
-    --hk-teal: #F47B20;
+    --hk-orange: #D21F36;
+    --hk-orange-hover: #B0182C;
+    --hk-orange-light: #FDECEE;
+    --hk-coral: #D21F36;
+    --hk-teal: #D21F36;
     --hk-sand: #f4efe6;
     --hk-cream: #faf7f2;
-    --hk-teal-soft: #FFF3E8;
+    --hk-teal-soft: #FDECEE;
     --hk-sic: #2563eb;
     --hk-sic-soft: #dbeafe;
-    --hk-pvt: #c2410c;
-    --hk-pvt-soft: #ffedd5;
+    --hk-pvt: #B0182C;
+    --hk-pvt-soft: #FDECEE;
     --hk-radius: 18px;
     --hk-radius-sm: 12px;
     --hk-shadow: 0 16px 48px rgba(7, 21, 37, 0.1);
@@ -97,7 +97,7 @@
     border-radius: 50%;
 }
 .hk-act-legend__dot--sic { background: #60a5fa; }
-.hk-act-legend__dot--pvt { background: #fb923c; }
+.hk-act-legend__dot--pvt { background: #F0566A; }
 
 .hk-filter-card {
     background: #fff;
@@ -144,7 +144,7 @@
     background: var(--hk-orange-hover);
     color: #fff;
     transform: translateY(-1px);
-    box-shadow: 0 6px 20px rgba(244, 123, 32, 0.3);
+    box-shadow: 0 6px 20px rgba(210, 31, 54, 0.3);
 }
 
 .hk-results-bar {
@@ -211,7 +211,7 @@
 }
 .hk-badge--featured { background: rgba(220, 53, 69, 0.92); color: #fff; }
 .hk-badge--sic { background: rgba(43, 108, 176, 0.92); color: #fff; }
-.hk-badge--pvt { background: rgba(192, 86, 33, 0.92); color: #fff; }
+.hk-badge--pvt { background: rgba(176, 24, 44, 0.92); color: #fff; }
 .hk-activity-card__body {
     padding: 1.25rem 1.35rem 1.35rem;
     flex: 1;
@@ -348,8 +348,8 @@
 }
 .hk-detail-chip i { opacity: 0.85; }
 .hk-detail-chip--price {
-    background: rgba(232, 168, 124, 0.25);
-    border-color: rgba(232, 168, 124, 0.4);
+    background: rgba(210, 31, 54, 0.25);
+    border-color: rgba(210, 31, 54, 0.4);
     font-weight: 600;
 }
 
@@ -441,7 +441,7 @@
     white-space: nowrap;
 }
 .hk-price-tag--sic { background: #e8f4fd; color: #012f63; }
-.hk-price-tag--pvt { background: #fff3e0; color: #c05621; }
+.hk-price-tag--pvt { background: #FDECEE; color: #B0182C; }
 .hk-route-item__price small { display: block; font-size: 0.65rem; color: #94a3b8; text-transform: uppercase; }
 .hk-route-item__price strong { font-size: 1rem; color: var(--hk-teal); }
 
@@ -958,7 +958,7 @@
 .hk-service-pick__option.is-selected--pvt {
     border-color: var(--hk-pvt);
     background: var(--hk-pvt-soft);
-    box-shadow: 0 4px 14px rgba(194, 65, 12, 0.15);
+    box-shadow: 0 4px 14px rgba(176, 24, 44, 0.15);
 }
 .hk-service-pick__option.is-selected--sic .hk-service-pick__icon { color: var(--hk-sic); }
 .hk-service-pick__option.is-selected--pvt .hk-service-pick__icon { color: var(--hk-pvt); }
@@ -1978,7 +1978,7 @@ body.activity-booking-page {
     height: 4px;
     margin-top: 0.75rem;
     border-radius: 999px;
-    background: var(--hk-orange, #F47B20);
+    background: var(--hk-orange, #D21F36);
 }
 .hk-pkg-detail-page .hk-pkg-hero .hk-detail-chip,
 .hk-pkg-detail-page .hk-pkg-hero .hk-pkg-hero-price {

@@ -4,8 +4,8 @@
 @section('meta_description', 'Choose a ready-made holiday package or customize your own day-wise itinerary with live pricing.')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=9">
-<link rel="stylesheet" href="{{ asset('assets/css/hk-custom-package.css') }}?v=16">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-custom-package.css') }}?v=17">
 @endsection
 
 @section('body_class')

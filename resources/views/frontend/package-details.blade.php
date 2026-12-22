@@ -42,8 +42,8 @@
 
 @if($isActivity)
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.5">
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=24">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
 @endsection
 
 @section('body_class')
@@ -230,8 +230,8 @@ window.triggerGygGallery = function (e) {
 
 @else
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.5">
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=25">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
 @endsection
 
 @section('body_class')

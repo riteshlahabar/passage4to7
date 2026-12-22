@@ -2,10 +2,8 @@
     <table>
         <tr>
             <td class="logo">
-                @if($logo && file_exists(public_path($logo)))
-                    <img src="{{ public_path($logo) }}" alt="{{ $siteName }}">
-                @elseif(file_exists(public_path('assets/img/HolidayKart.png')))
-                    <img src="{{ public_path('assets/img/HolidayKart.png') }}" alt="{{ $siteName }}">
+                @if(file_exists(public_path('assets/img/passage4to7-logo.png')))
+                    <img src="{{ public_path('assets/img/passage4to7-logo.png') }}" alt="{{ $siteName }}">
                 @else
                     {{ $siteName }}
                 @endif

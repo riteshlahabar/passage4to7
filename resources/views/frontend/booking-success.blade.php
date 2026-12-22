@@ -4,7 +4,7 @@
 @section('meta_description', 'Your travel package booking has been confirmed with HolidayKart.')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=25">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
 @endsection
 
 @section('content')

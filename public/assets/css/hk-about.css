@@ -51,7 +51,7 @@ body.hk-about-page {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(ellipse 60% 50% at 0% 20%, rgba(253, 139, 0, 0.08), transparent 60%),
+        radial-gradient(ellipse 60% 50% at 0% 20%, rgba(210, 31, 54, 0.08), transparent 60%),
         radial-gradient(ellipse 50% 40% at 100% 80%, rgba(0, 30, 64, 0.06), transparent 55%);
     pointer-events: none;
 }
@@ -68,7 +68,7 @@ body.hk-about-page {
     bottom: 0;
     width: calc(100% - 24px);
     height: calc(100% - 24px);
-    border: 2px solid #fd8b00;
+    border: 2px solid #D21F36;
     border-radius: 1rem;
     z-index: 0;
 }
@@ -122,7 +122,7 @@ body.hk-about-page {
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: #fd8b00;
+    color: #D21F36;
 }
 
 .hk-founder__stat {
@@ -165,7 +165,7 @@ body.hk-about-page {
     background: #001e40;
     color: #fff;
     border-radius: 1rem;
-    border-left: 4px solid #fd8b00;
+    border-left: 4px solid #D21F36;
 }
 
 .hk-founder__quote-mark {
@@ -175,7 +175,7 @@ body.hk-about-page {
     font-family: Georgia, serif;
     font-size: 3.25rem;
     line-height: 1;
-    color: #fd8b00;
+    color: #D21F36;
     opacity: 0.45;
     pointer-events: none;
 }
@@ -201,7 +201,7 @@ body.hk-about-page {
     font-weight: 600;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: #fd8b00;
+    color: #D21F36;
     white-space: nowrap;
 }
 

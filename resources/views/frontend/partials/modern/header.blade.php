@@ -16,7 +16,7 @@
                             @endif
                         @else
                             @if(App\Models\Setting::get('points_enabled', true))
-                                <a href="{{ route('user.register') }}" class="topbar-need-help fw-semibold me-3" style="text-decoration: none; color: #F47B20;">
+                                <a href="{{ route('user.register') }}" class="topbar-need-help fw-semibold me-3" style="text-decoration: none; color: #D21F36;">
                                     <i class="bi bi-gift-fill me-1"></i> Signup & get special discount!
                                 </a>
                             @endif

@@ -31,7 +31,7 @@
             <div class="row gy-5">
                 <div class="col-lg-4 col-md-6">
                     <a href="{{ route('home') }}" class="hkc-footer__logo">
-                        <img src="{{ $headerLogo }}" alt="{{ $siteName }}">
+                        <img src="{{ $footerLogo }}" alt="{{ $siteName }}">
                     </a>
                     <p class="hkc-footer__about">Trusted travel desk for curated holidays, airport transfers, and local experiences — transparent pricing, personal guidance.</p>
                     @if($contactAddress)

@@ -4,7 +4,7 @@
 @section('meta_description', 'Browse our curated ' . strtolower($pageTitle ?? 'packages') . '. Filter by destination, duration, and price to find your perfect holiday.')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=9">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
 @endsection
 
 @section('body_class')

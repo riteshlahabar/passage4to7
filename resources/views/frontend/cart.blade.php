@@ -5,7 +5,7 @@
 @section('body_class', 'transfer-page cart-page')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.4">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
 <link rel="stylesheet" href="{{ asset('assets/css/cart.css') }}?v=12">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@19.5.6/build/css/intlTelInput.css">
 <style>
@@ -95,17 +95,17 @@
     border-color: #94a3b8;
 }
 .cart-terms-box .form-check-input:checked {
-    background-color: #f37021;
-    border-color: #f37021;
+    background-color: #D21F36;
+    border-color: #D21F36;
 }
 .cart-terms-link {
-    color: #f37021;
+    color: #D21F36;
     font-weight: 600;
     text-decoration: underline;
     text-underline-offset: 2px;
 }
 .cart-terms-link:hover {
-    color: #d45f16;
+    color: #B0182C;
 }
 .cart-terms-modal-box {
     max-width: 560px;
@@ -145,7 +145,7 @@
     font-weight: 700;
 }
 .cart-terms-modal-body a {
-    color: #f37021;
+    color: #D21F36;
     font-weight: 600;
 }
 .cart-terms-modal-box .custom-confirm-modal-actions {

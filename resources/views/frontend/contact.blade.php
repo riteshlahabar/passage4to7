@@ -22,7 +22,7 @@
                     "surface-container": "#e7eeff",
                     "on-tertiary-container": "#9fa4a7",
                     "inverse-primary": "#b0c6ff",
-                    "secondary-container": "#fd761a",
+                    "secondary-container": "#D21F36",
                     "inverse-on-surface": "#ecf1ff",
                     "tertiary-container": "#353a3d",
                     "surface-variant": "#d8e3fb",
@@ -30,11 +30,11 @@
                     "inverse-surface": "#263143",
                     "on-surface": "#111c2d",
                     "error-container": "#ffdad6",
-                    "secondary-fixed-dim": "#ffb690",
+                    "secondary-fixed-dim": "#ffb3ba",
                     "on-surface-variant": "#434651",
                     "tertiary-fixed-dim": "#c3c7cb",
                     "on-tertiary-fixed": "#171c1f",
-                    "on-secondary-container": "#5c2400",
+                    "on-secondary-container": "#ffffff",
                     "surface-container-low": "#f0f3ff",
                     "on-secondary": "#ffffff",
                     "surface-container-lowest": "#ffffff",
@@ -44,11 +44,11 @@
                     "surface-tint": "#375ca8",
                     "on-background": "#111c2d",
                     "on-tertiary": "#ffffff",
-                    "secondary": "#9d4300",
+                    "secondary": "#B0182C",
                     "primary-fixed": "#d9e2ff",
                     "on-error-container": "#93000a",
                     "surface-container-highest": "#d8e3fb",
-                    "on-secondary-fixed": "#341100",
+                    "on-secondary-fixed": "#40000a",
                     "surface": "#f9f9ff",
                     "on-primary-fixed": "#001945",
                     "on-tertiary-fixed-variant": "#43474b",
@@ -56,10 +56,10 @@
                     "surface-bright": "#f9f9ff",
                     "on-primary": "#ffffff",
                     "tertiary-fixed": "#dfe3e7",
-                    "on-secondary-fixed-variant": "#783200",
+                    "on-secondary-fixed-variant": "#8F1224",
                     "primary-fixed-dim": "#b0c6ff",
                     "primary-container": "#003580",
-                    "secondary-fixed": "#ffdbca",
+                    "secondary-fixed": "#ffdadd",
                     "on-error": "#ffffff",
                     "background": "#f9f9ff",
                     "primary": "#002155",
@@ -102,7 +102,7 @@
         },
     }
 </script>
-<link rel="stylesheet" href="{{ asset('assets/css/hk-contact.css') }}?v=1">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-contact.css') }}?v=2">
 @endsection
 
 @section('content')

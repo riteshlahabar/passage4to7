@@ -4,7 +4,7 @@
 @section('title', 'Book Airport Transfer - ' . \App\Models\Setting::get('site_name', 'HolidayKart'))
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.5">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
 @endsection
 
 @section('content')

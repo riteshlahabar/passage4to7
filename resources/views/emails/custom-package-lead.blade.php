@@ -42,7 +42,7 @@
             color: #012f63;
             font-size: 16px;
             font-weight: 600;
-            border-bottom: 2px solid #FFF3E8;
+            border-bottom: 2px solid #FDECEE;
             padding-bottom: 8px;
         }
         .content h2:first-of-type {
@@ -77,8 +77,8 @@
         .item-list li {
             padding: 10px 14px;
             margin-bottom: 8px;
-            background: #FFF3E8;
-            border-left: 4px solid #F47B20;
+            background: #FDECEE;
+            border-left: 4px solid #D21F36;
             border-radius: 0 6px 6px 0;
             font-size: 14px;
         }

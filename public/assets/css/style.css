@@ -10644,7 +10644,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .service-wrapper.three {
-  background-image: url(../img/home3/home3-service-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home3/home3-service-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   padding: 45px 50px;
@@ -10780,7 +10780,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .service-wrapper.four {
-  background-image: url(../img/home5/home5-service-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home5/home5-service-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: unset;
@@ -11068,7 +11068,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .package-card .package-img-wrap .batch span.discount {
-  background-color: #FF8B00;
+  background-color: #D21F36;
 }
 
 .package-card .package-img-wrap .batch span.yellow-bg {
@@ -13467,7 +13467,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .counter-section .single-counter .icon.orange svg {
-  fill: #D15716;
+  fill: #B0182C;
 }
 
 .counter-section .single-counter .icon.green svg {
@@ -13711,7 +13711,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .counter-section.three .single-counter .icon.orange {
-  background-color: #D15716;
+  background-color: #B0182C;
 }
 
 .counter-section.three .single-counter .icon.blue {
@@ -13739,7 +13739,7 @@ header.style-3.three .nav-right .primary-btn1 {
 
 .counter-section.five .counter-wrapper {
   padding: 73px 40px;
-  background-image: url(../img/home9/home9-counter-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home9/home9-counter-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 20px;
@@ -13844,7 +13844,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .counter-section.five .single-counter .icon.orange {
-  background-color: #D15716;
+  background-color: #B0182C;
 }
 
 .counter-section.five .single-counter .icon.blue {
@@ -15587,7 +15587,7 @@ header.style-3.three .nav-right .primary-btn1 {
   20. Home2 About Section CSS
 ========================================*/
 .home2-about-section {
-  background-image: url(../img/home2/home2-about-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home2/home2-about-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   padding: 100px 0;
@@ -18805,7 +18805,7 @@ header.style-3.three .nav-right .primary-btn1 {
   31. Home3 Tour Guide Section CSS
 ========================================*/
 .home3-tour-guide-section {
-  background-image: url(../img/home3/home3-tour-guide-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home3/home3-tour-guide-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   padding: 100px 0;
@@ -20308,7 +20308,7 @@ header.style-3.three .nav-right .primary-btn1 {
   37. Home4 About Section CSS
 ========================================*/
 .home4-about-section {
-  background-image: url(../img/home4/home4-about-bg.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home4/home4-about-bg.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 50px;
@@ -21492,7 +21492,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .home4-counter-section .counter-wrapper .single-counter.two .content svg {
-  fill: #D15716;
+  fill: #B0182C;
 }
 
 .home4-counter-section .counter-wrapper .single-counter.three .content svg {
@@ -21546,7 +21546,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .home4-counter-section.style-2 .counter-wrapper .single-counter:nth-child(3) {
-  background-color: #FFF2E2;
+  background-color: #FDECEE;
 }
 
 .home4-counter-section.style-2 .vector1 {
@@ -22663,7 +22663,7 @@ header.style-3.three .nav-right .primary-btn1 {
 
 .refund-area.two .refund-wrap {
   border: unset;
-  background-color: #FFF2E2;
+  background-color: #FDECEE;
 }
 
 .refund-area.two .vector1 {
@@ -23043,7 +23043,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .home5-about-section .counter-area .single-counter .icon.orange {
-  background-color: #D15716;
+  background-color: #B0182C;
 }
 
 .home5-about-section .counter-area .single-counter .icon.blue {
@@ -26267,7 +26267,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .home7-destination-section .feature-wrapper {
-  background-color: #FFF2E2;
+  background-color: #FDECEE;
   padding: 55px 50px;
   border-radius: 20px;
 }
@@ -27585,7 +27585,7 @@ header.style-3.three .nav-right .primary-btn1 {
 
 .home7-testimonial-section.three .testimonail-wrapper-area .testimonial-wrapper {
   padding: 100px 0;
-  background-color: #FFF2E2;
+  background-color: #FDECEE;
   border-radius: 20px;
   border: unset;
 }
@@ -33668,7 +33668,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .booking-modal .modal-dialog .modal-content .modal-body .package-list .accordion .accordion-item:nth-child(4) .accordion-header .accordion-button .batch span {
-  background-color: #FF8B00;
+  background-color: #D21F36;
 }
 
 .booking-modal .modal-dialog .modal-content .modal-body .package-list .accordion .accordion-item:nth-child(5) .accordion-header .accordion-button .batch span {
@@ -33676,7 +33676,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .booking-modal .modal-dialog .modal-content .modal-body .package-list .accordion .accordion-item:nth-child(6) .accordion-header .accordion-button .batch span {
-  background-color: #D15716;
+  background-color: #B0182C;
 }
 
 .booking-modal .modal-dialog .modal-content .modal-body .package-list .accordion .accordion-item:nth-child(7) .accordion-header .accordion-button .batch span {
@@ -40799,7 +40799,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .hotel-card .hotel-img-wrap .batch span.yellow-bg {
-  background-color: #FF8B00;
+  background-color: #D21F36;
 }
 
 .hotel-card .hotel-content {
@@ -41777,7 +41777,7 @@ header.style-3.three .nav-right .primary-btn1 {
 }
 
 .hotel-details-page .hotel-details-wrapper .booking-area .hotel-room-list .accordion .accordion-item:nth-child(4) .accordion-header .accordion-button .batch span {
-  background-color: #FF8B00;
+  background-color: #D21F36;
 }
 
 .hotel-details-page .hotel-details-wrapper .booking-area .hotel-room-list .accordion .accordion-item:nth-child(5) .accordion-header .accordion-button .batch span {
@@ -43448,7 +43448,7 @@ header.style-3.three .nav-right .primary-btn1 {
 ========================================*/
 .city-activities-section .city-activities-wrapper {
   padding: 40px 0;
-  background-image: url(../img/home9/city-activities-bg-img.png), linear-gradient(180deg, #FFF2E2 0%, #FFF2E2 100%);
+  background-image: url(../img/home9/city-activities-bg-img.png), linear-gradient(180deg, #FDECEE 0%, #FDECEE 100%);
   background-size: cover;
   background-repeat: no-repeat;
   border-radius: 20px;

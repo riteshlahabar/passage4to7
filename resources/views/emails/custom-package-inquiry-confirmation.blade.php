@@ -65,7 +65,7 @@
             font-weight: 600;
         }
         .highlight {
-            color: #F47B20;
+            color: #D21F36;
             font-weight: 700;
         }
         .footer {

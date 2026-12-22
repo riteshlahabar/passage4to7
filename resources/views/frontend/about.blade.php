@@ -19,7 +19,7 @@
             extend: {
                 colors: {
                     "background": "#f7fafd",
-                    "on-secondary-fixed-variant": "#6e3900",
+                    "on-secondary-fixed-variant": "#8F1224",
                     "on-tertiary-fixed": "#001e2d",
                     "surface-container-highest": "#e0e3e6",
                     "surface-variant": "#e0e3e6",
@@ -33,28 +33,28 @@
                     "on-background": "#181c1e",
                     "tertiary-fixed-dim": "#83cfff",
                     "on-surface-variant": "#43474f",
-                    "secondary": "#904d00",
+                    "secondary": "#B0182C",
                     "surface": "#f7fafd",
                     "error": "#ba1a1a",
                     "on-error-container": "#93000a",
                     "on-primary-container": "#799dd6",
-                    "secondary-fixed-dim": "#ffb77d",
+                    "secondary-fixed-dim": "#ffb3ba",
                     "on-primary-fixed": "#001b3c",
                     "on-secondary": "#ffffff",
-                    "on-secondary-container": "#603100",
+                    "on-secondary-container": "#ffffff",
                     "inverse-primary": "#a7c8ff",
                     "outline-variant": "#c3c6d1",
                     "surface-container-lowest": "#ffffff",
-                    "secondary-container": "#fd8b00",
+                    "secondary-container": "#D21F36",
                     "surface-tint": "#3a5f94",
                     "inverse-on-surface": "#eef1f4",
                     "surface-container": "#ebeef1",
                     "tertiary-container": "#00374f",
                     "surface-dim": "#d7dadd",
-                    "secondary-fixed": "#ffdcc3",
+                    "secondary-fixed": "#ffdadd",
                     "on-tertiary-fixed-variant": "#004c6b",
                     "tertiary": "#002131",
-                    "on-secondary-fixed": "#2f1500",
+                    "on-secondary-fixed": "#40000a",
                     "surface-container-low": "#f1f4f7",
                     "primary-fixed-dim": "#a7c8ff",
                     "tertiary-fixed": "#c6e7ff",
@@ -105,7 +105,7 @@
         },
     }
 </script>
-<link rel="stylesheet" href="{{ asset('assets/css/hk-about.css') }}?v=3">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-about.css') }}?v=4">
 @endsection
 
 @section('content')

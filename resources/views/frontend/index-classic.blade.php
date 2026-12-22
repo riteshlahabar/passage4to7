@@ -7,7 +7,7 @@
 
 @section('styles')
 @if(\App\Support\PageSettings::sectionEnabled('activities'))
-<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=9">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-activities.css') }}?v=26">
 @endif
 @endsection
 

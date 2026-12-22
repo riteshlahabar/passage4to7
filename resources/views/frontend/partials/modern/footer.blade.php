@@ -30,7 +30,7 @@
                 <div class="hk-footer__grid">
                     <div class="hk-footer__brand">
                         <a href="{{ route('home') }}" class="hk-footer__logo">
-                            <img src="{{ $headerLogo }}" alt="{{ $siteName }}">
+                            <img src="{{ $footerLogo }}" alt="{{ $siteName }}">
                         </a>
                         <p class="hk-footer__tagline">Curated trips, local experts, and transparent pricing for transfers, activities, and holiday packages.</p>
                         @if($contactAddress)

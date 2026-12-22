@@ -1,7 +1,5 @@
 @php
-    $loaderLogo = App\Models\Setting::get('site_logo')
-        ? asset(App\Models\Setting::get('site_logo'))
-        : asset('assets/img/HolidayKart.png');
+    $loaderLogo = asset('assets/img/passage4to7-logo.png');
     $loaderSiteName = App\Models\Setting::get('site_name', 'HolidayKart');
 @endphp
 <div id="hk-page-loader" class="hk-page-loader" role="status" aria-live="polite" aria-busy="true">

@@ -37,8 +37,7 @@ class RazorPayController extends Controller
         }
 
         $siteName = Setting::get('site_name', 'HolidayKart');
-        $logo = Setting::get('site_logo');
-        $businessLogo = $logo ? asset($logo) : asset('assets/img/logo.svg');
+        $businessLogo = asset('assets/img/passage4to7-logo.png');
 
         return view('payment.razorpay', [
             'session' => $session,

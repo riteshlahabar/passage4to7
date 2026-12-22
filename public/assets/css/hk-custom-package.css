@@ -250,7 +250,7 @@ body.hk-theme-classic .hk-custom-builder .passengers-counter-btn:hover:not(:disa
 }
 
 .hk-cb-day-tab__count {
-  background: #F47B20;
+  background: #D21F36;
   color: #fff;
   border-radius: 999px;
   min-width: 18px;
@@ -389,7 +389,7 @@ body.hk-theme-classic .hk-custom-builder .passengers-counter-btn:hover:not(:disa
 }
 
 .hk-cb-catalog-card__meta i {
-  color: #F47B20;
+  color: #D21F36;
   margin-right: 4px;
 }
 
@@ -422,7 +422,7 @@ body.hk-theme-classic .hk-custom-builder .passengers-counter-btn:hover:not(:disa
 .hk-cb-catalog-card__btn {
   border: 0;
   border-radius: 4px;
-  background: #F47B20;
+  background: #D21F36;
   color: #fff;
   font-size: 0.78rem;
   font-weight: 700;
@@ -431,7 +431,7 @@ body.hk-theme-classic .hk-custom-builder .passengers-counter-btn:hover:not(:disa
 }
 
 .hk-cb-catalog-card__btn:hover {
-  background: #d96a15;
+  background: #B0182C;
 }
 
 body.hk-theme-classic .hk-cb-catalog-card__title,
@@ -645,7 +645,7 @@ body.hk-theme-classic .hk-cb-catalog-card.is-arrival {
   width: 100%;
   border: 0;
   border-radius: 10px;
-  background: #F47B20;
+  background: #D21F36;
   color: #fff;
   font-weight: 700;
   padding: 12px 14px;

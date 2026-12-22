@@ -1,15 +1,15 @@
 /**
  * HolidayKart — brand tokens, header & global UI
- * Logo palette: navy #012f63 + orange #F47B20
+ * Logo palette: navy #012f63 + red #D21F36
  */
 :root {
   --hk-navy: #012f63;
   --hk-navy-mid: #024a7a;
   --hk-navy-deep: #071525;
-  --hk-orange: #F47B20;
-  --hk-orange-hover: #d96a15;
-  --hk-orange-dark: #c45e10;
-  --hk-orange-light: #FFF3E8;
+  --hk-orange: #D21F36;
+  --hk-orange-hover: #B0182C;
+  --hk-orange-dark: #8F1224;
+  --hk-orange-light: #FDECEE;
 
   --primary-color1: #012f63;
   --primary-color1-opc: 1, 47, 99;
@@ -17,10 +17,10 @@
   --primary-color2-opc: 2, 74, 122;
   --primary-color4: #012f63;
   --primary-color4-opc: 1, 47, 99;
-  --bs-primary: #F47B20;
-  --bs-primary-rgb: 244, 123, 32;
+  --bs-primary: #D21F36;
+  --bs-primary-rgb: 210, 31, 54;
   --bs-link-color: #012f63;
-  --bs-link-hover-color: #F47B20;
+  --bs-link-hover-color: #D21F36;
 }
 
 .btn-primary,
@@ -29,23 +29,23 @@
 .btn-primary:active,
 .btn-primary.disabled,
 .btn-primary:disabled {
-  --bs-btn-bg: #F47B20;
-  --bs-btn-border-color: #F47B20;
-  --bs-btn-hover-bg: #d96a15;
-  --bs-btn-hover-border-color: #d96a15;
-  --bs-btn-active-bg: #c45e10;
-  --bs-btn-active-border-color: #c45e10;
-  --bs-btn-disabled-bg: #F47B20;
-  --bs-btn-disabled-border-color: #F47B20;
+  --bs-btn-bg: #D21F36;
+  --bs-btn-border-color: #D21F36;
+  --bs-btn-hover-bg: #B0182C;
+  --bs-btn-hover-border-color: #B0182C;
+  --bs-btn-active-bg: #8F1224;
+  --bs-btn-active-border-color: #8F1224;
+  --bs-btn-disabled-bg: #D21F36;
+  --bs-btn-disabled-border-color: #D21F36;
 }
 
 .btn-outline-primary {
-  --bs-btn-color: #F47B20;
-  --bs-btn-border-color: #F47B20;
-  --bs-btn-hover-bg: #F47B20;
-  --bs-btn-hover-border-color: #F47B20;
-  --bs-btn-active-bg: #d96a15;
-  --bs-btn-active-border-color: #d96a15;
+  --bs-btn-color: #D21F36;
+  --bs-btn-border-color: #D21F36;
+  --bs-btn-hover-bg: #D21F36;
+  --bs-btn-hover-border-color: #D21F36;
+  --bs-btn-active-bg: #B0182C;
+  --bs-btn-active-border-color: #B0182C;
 }
 
 .text-primary {
@@ -57,26 +57,26 @@
 }
 
 .form-check-input:checked {
-  background-color: #F47B20;
-  border-color: #F47B20;
+  background-color: #D21F36;
+  border-color: #D21F36;
 }
 
 .form-control:focus,
 .form-select:focus {
-  border-color: #F47B20;
-  box-shadow: 0 0 0 0.25rem rgba(244, 123, 32, 0.2);
+  border-color: #D21F36;
+  box-shadow: 0 0 0 0.25rem rgba(210, 31, 54, 0.2);
 }
 
 .page-link.active,
 .active > .page-link,
 .page-link:focus {
-  background-color: #F47B20;
-  border-color: #F47B20;
+  background-color: #D21F36;
+  border-color: #D21F36;
 }
 
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
-  background-color: #F47B20;
+  background-color: #D21F36;
 }
 
 /* ========== Fixed header (topbar + nav always visible) ========== */
@@ -256,17 +256,17 @@ body {
   white-space: nowrap;
   font-size: 14px;
   font-weight: 600;
-  color: #F47B20 !important;
+  color: #D21F36 !important;
   text-decoration: none;
 }
 
 .topbar-area a.topbar-need-help:hover,
 .topbar-need-help:hover {
-  color: #d96a15 !important;
+  color: #B0182C !important;
 }
 
 .topbar-need-help i {
-  color: #F47B20 !important;
+  color: #D21F36 !important;
 }
 
 .topbar-whatsapp {
@@ -744,7 +744,7 @@ body {
 .filter-wrapper.filter-transfer-only .hk-pax-stepper__btn:hover:not(:disabled) {
   border-color: var(--primary-color1);
   color: var(--primary-color1);
-  background: #fff8f2;
+  background: #fef5f6;
 }
 
 .filter-wrapper.filter-transfer-only .hk-pax-stepper__btn:disabled {
@@ -998,7 +998,7 @@ body {
   --hk-footer-muted: rgba(244, 247, 251, 0.62);
   --hk-footer-line: rgba(255, 255, 255, 0.12);
   background:
-    radial-gradient(ellipse 80% 60% at 100% 0%, rgba(244, 123, 32, 0.18), transparent 55%),
+    radial-gradient(ellipse 80% 60% at 100% 0%, rgba(210, 31, 54, 0.18), transparent 55%),
     radial-gradient(ellipse 70% 50% at 0% 100%, rgba(2, 74, 122, 0.45), transparent 50%),
     linear-gradient(165deg, var(--hk-navy-deep) 0%, var(--hk-navy) 48%, #023a5c 100%);
   color: var(--hk-footer-ink);
@@ -1518,13 +1518,13 @@ body {
 }
 
 .alt-btn {
-  background-color: #ff9800 !important;
-  border-color: #ff9800 !important;
+  background-color: #D21F36 !important;
+  border-color: #D21F36 !important;
   color: #fff !important;
 }
 .alt-btn:hover {
-  background-color: #e68a00 !important;
-  border-color: #e68a00 !important;
+  background-color: #B0182C !important;
+  border-color: #B0182C !important;
 }
 
 .cart-page-wrap .card,
@@ -1684,8 +1684,8 @@ body {
 
 /* ========== Package listing card (Scenic Thailand style) ========== */
 .hk-pkg-card {
-  --hk-pkg-accent: #F47B20;
-  --hk-pkg-accent-hover: #d96a15;
+  --hk-pkg-accent: #D21F36;
+  --hk-pkg-accent-hover: #B0182C;
   --hk-pkg-ink: #1a1a1a;
   --hk-pkg-muted: #8a8a8a;
   --hk-pkg-theme-bg: #e8eef2;
@@ -1953,8 +1953,8 @@ body {
 
 /* ========== Homepage transfer cards ========== */
 .hk-home-transfer-card {
-  --hk-transfer-accent: #F47B20;
-  --hk-transfer-accent-hover: #d96a15;
+  --hk-transfer-accent: #D21F36;
+  --hk-transfer-accent-hover: #B0182C;
   --hk-transfer-navy: #012f63;
   background: #fff;
   border-radius: 4px;

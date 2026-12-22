@@ -390,12 +390,11 @@ class CustomPackageController extends Controller
         }
 
         $siteName = Setting::get('site_name', 'HolidayKart');
-        $logo = Setting::get('site_logo');
         $email = Setting::get('contact_email');
         $phone = Setting::get('contact_phone');
         $address = Setting::get('contact_address');
 
-        $pdf = Pdf::loadView('pdf.custom-package-save', compact('save', 'siteName', 'logo', 'email', 'phone', 'address'));
+        $pdf = Pdf::loadView('pdf.custom-package-save', compact('save', 'siteName', 'email', 'phone', 'address'));
 
         return $pdf->download('custom-package-'.$save->id.'.pdf');
     }

@@ -4,8 +4,8 @@
 @section('meta_description', 'Select activities and transfers, share your details, and our team will craft a custom holiday package for you.')
 
 @section('styles')
-<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.4">
-<link rel="stylesheet" href="{{ asset('assets/css/hk-package-request.css') }}?v=11">
+<link rel="stylesheet" href="{{ asset('assets/css/transfer.css') }}?v=4.6">
+<link rel="stylesheet" href="{{ asset('assets/css/hk-package-request.css') }}?v=12">
 @endsection
 
 @section('body_class', 'hk-pkg-req-page')

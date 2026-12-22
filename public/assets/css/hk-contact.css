@@ -23,8 +23,8 @@
 }
 
 .hk-contact-focus:focus {
-    box-shadow: 0 0 0 2px rgba(157, 67, 0, 0.2);
-    border-color: #9d4300;
+    box-shadow: 0 0 0 2px rgba(176, 24, 44, 0.2);
+    border-color: #B0182C;
 }
 
 .hk-contact-glass {
